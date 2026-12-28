@@ -276,8 +276,8 @@ export const en: Copy = {
     submit: 'Book a free trial lesson',
     sending: 'Sending…',
     legal: 'We will use your details only to contact you about the lesson.',
-    doneTitle: 'Got it!',
-    doneText: 'Your request has arrived. We will write to arrange the lesson.',
+    doneTitle: 'Thank you for your request',
+    doneText: 'We have your contact and will write to arrange your trial lesson.',
     failedTitle: 'It didn’t send',
     failedText: 'Check your internet and try again, or',
     failedLink: 'message us on Telegram',
@@ -295,8 +295,8 @@ export const en: Copy = {
     home: 'Back to the home page',
   },
   error: {
-    title: 'The film got stuck',
-    text: 'The page did not load completely. Please try again.',
+    title: 'The page didn’t load',
+    text: 'Please try again or come back a little later.',
     retry: 'Try again',
   },
 }

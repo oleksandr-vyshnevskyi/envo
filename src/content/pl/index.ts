@@ -273,8 +273,8 @@ export const pl = {
     submit: 'Umów bezpłatną lekcję próbną',
     sending: 'Wysyłamy…',
     legal: 'Dane wykorzystamy tylko do kontaktu w sprawie lekcji.',
-    doneTitle: 'Mamy to!',
-    doneText: 'Zgłoszenie dotarło. Napiszemy, żeby ustalić termin lekcji.',
+    doneTitle: 'Dziękujemy za zgłoszenie',
+    doneText: 'Mamy Twój kontakt i napiszemy, żeby ustalić termin lekcji próbnej.',
     failedTitle: 'Nie udało się wysłać',
     failedText: 'Sprawdź internet i spróbuj jeszcze raz albo',
     failedLink: 'napisz na Telegramie',
@@ -292,8 +292,8 @@ export const pl = {
     home: 'Wróć na stronę główną',
   },
   error: {
-    title: 'Coś się zacięło',
-    text: 'Strona nie wczytała się do końca. Spróbuj jeszcze raz.',
+    title: 'Strona się nie wczytała',
+    text: 'Spróbuj jeszcze raz albo wróć trochę później.',
     retry: 'Spróbuj jeszcze raz',
   },
 }

@@ -131,8 +131,9 @@
 
 .done {
   font-family: var(--display);
-  font-size: 64px;
+  font-size: clamp(46px, calc(4 * var(--u)), 64px);
   line-height: 0.95;
+  text-wrap: balance;
 }
 
 .done:focus {
