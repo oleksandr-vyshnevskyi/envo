@@ -5,6 +5,7 @@ import { usePathname } from 'next/navigation'
 import { useEffect, useRef, useState, type FormEvent } from 'react'
 
 import { useCopy } from '@/components/CopyProvider'
+import { Reveal } from '@/components/ui/Reveal'
 import { sendLead } from '@/lib/actions'
 import { track } from '@/lib/analytics'
 import { COURSES, type Course } from '@/lib/courses'
@@ -71,7 +72,7 @@ export const LeadForm = ({ telegram, course }: Props) => {
 
   if (status === 'sent') {
     return (
-      <div className={styles.card} role="status">
+      <div className={`${styles.card} ${styles.sent}`} role="status">
         <h3 ref={doneRef} tabIndex={-1} className={styles.done}>
           {copy.doneTitle}
         </h3>
@@ -96,9 +97,11 @@ export const LeadForm = ({ telegram, course }: Props) => {
           aria-describedby="lead-name-error"
           onInput={() => errors.name && setErrors({ ...errors, name: undefined })}
         />
-        <span id="lead-name-error" className={styles.error}>
-          {errors.name && copy.errors[errors.name]}
-        </span>
+        <Reveal isOpen={Boolean(errors.name)}>
+          <span id="lead-name-error" className={styles.error}>
+            {errors.name && copy.errors[errors.name]}
+          </span>
+        </Reveal>
       </div>
       <div className={styles.field}>
         <label htmlFor="lead-contact">{copy.contact}</label>
@@ -114,9 +117,11 @@ export const LeadForm = ({ telegram, course }: Props) => {
           aria-describedby="lead-contact-error"
           onInput={() => errors.contact && setErrors({ ...errors, contact: undefined })}
         />
-        <span id="lead-contact-error" className={styles.error}>
-          {errors.contact && copy.errors[errors.contact]}
-        </span>
+        <Reveal isOpen={Boolean(errors.contact)}>
+          <span id="lead-contact-error" className={styles.error}>
+            {errors.contact && copy.errors[errors.contact]}
+          </span>
+        </Reveal>
       </div>
       <div className={styles.field}>
         <label htmlFor="lead-course">{copy.course}</label>

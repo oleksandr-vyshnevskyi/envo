@@ -5,6 +5,7 @@ import { useEffect, useRef, useState } from 'react'
 
 import { useCopy } from '@/components/CopyProvider'
 import { levelMedia } from '@/content/media'
+import { useEntrance } from '@/lib/useEntrance'
 
 import styles from './Levels.module.css'
 
@@ -18,7 +19,9 @@ export const Levels = () => {
   const [current, setCurrent] = useState(0)
   const [isTouched, setIsTouched] = useState(false)
   const [isVisible, setIsVisible] = useState(false)
+  const detailsRef = useRef<HTMLDivElement>(null)
   const level = levels.items[current]
+  useEntrance(detailsRef, current)
 
   useEffect(() => {
     const stage = stageRef.current
@@ -64,7 +67,7 @@ export const Levels = () => {
           />
         ))}
         <div aria-live={isTouched ? 'polite' : 'off'} className={styles.subtitles}>
-          <p lang="en" className={styles.english}>
+          <p key={level.id} lang="en" className={styles.english}>
             {levelMedia[current].english}
           </p>
           <p lang={levels.subtitleLang} className={styles.polish}>
@@ -89,7 +92,7 @@ export const Levels = () => {
           ))}
         </div>
       </div>
-      <div aria-live={isTouched ? 'polite' : 'off'} className={styles.details}>
+      <div ref={detailsRef} aria-live={isTouched ? 'polite' : 'off'} className={styles.details}>
         <div className={styles.skills}>
           <h3>
             {level.id}: {levels.skills}

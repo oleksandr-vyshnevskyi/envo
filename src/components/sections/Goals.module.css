@@ -45,10 +45,6 @@
   padding: 6px 0 34px;
 }
 
-.panel[hidden] {
-  display: none;
-}
-
 .text {
   flex: 2 1 360px;
   max-width: 54ch;
@@ -81,4 +77,8 @@
   .item button:hover {
     padding-left: 16px;
   }
+}
+
+.panel a:focus-visible {
+  outline-offset: -5px;
 }

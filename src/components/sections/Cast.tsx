@@ -7,6 +7,7 @@ import { useCopy } from '@/components/CopyProvider'
 import { Photo } from '@/components/ui/Photo'
 import { Stars } from '@/components/ui/Stars'
 import type { TeacherView } from '@/lib/data'
+import { useEntrance } from '@/lib/useEntrance'
 
 import styles from './Cast.module.css'
 
@@ -14,7 +15,9 @@ export const Cast = ({ teachers }: { teachers: TeacherView[] }) => {
   const { copy, routes } = useCopy()
   const { cast, actions } = copy
   const rowRef = useRef<HTMLDivElement>(null)
+  const detailsRef = useRef<HTMLDivElement>(null)
   const [current, setCurrent] = useState(0)
+  useEntrance(detailsRef, current)
   const teacher = teachers[current]
 
   if (!teacher) return null
@@ -79,7 +82,7 @@ export const Cast = ({ teachers }: { teachers: TeacherView[] }) => {
           </Link>
         ))}
       </div>
-      <div className={styles.details}>
+      <div ref={detailsRef} className={styles.details}>
         <div className={styles.about}>
           <h3>{teacher.focus}</h3>
           <p className="muted">{teacher.summary}</p>

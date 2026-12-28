@@ -5,6 +5,7 @@ import { useRef, useState, type KeyboardEvent, type MouseEvent, type PointerEven
 import { useCopy } from '@/components/CopyProvider'
 import { Photo } from '@/components/ui/Photo'
 import type { Picture } from '@/lib/data'
+import { useEntrance } from '@/lib/useEntrance'
 
 import styles from './Certificates.module.css'
 
@@ -14,15 +15,23 @@ export const Certificates = ({ items }: Props) => {
   const copy = useCopy().copy.certificates
   const dialog = useRef<HTMLDialogElement>(null)
   const startX = useRef(0)
+  const viewRef = useRef<HTMLElement>(null)
   const [index, setIndex] = useState(0)
+  const [direction, setDirection] = useState(0)
   const active = items[index]
 
+  useEntrance(viewRef, index, { x: direction * 40, y: 0, step: 0 })
+
   const open = (next: number) => {
+    setDirection(0)
     setIndex(next)
     dialog.current?.showModal()
   }
 
-  const move = (step: number) => setIndex((index + step + items.length) % items.length)
+  const move = (step: number) => {
+    setDirection(step)
+    setIndex((index + step + items.length) % items.length)
+  }
 
   const handleKey = ({ key }: KeyboardEvent) => {
     if (items.length < 2) return
@@ -116,7 +125,7 @@ export const Certificates = ({ items }: Props) => {
             </button>
           </>
         )}
-        <figure className={styles.view}>
+        <figure ref={viewRef} className={styles.view}>
           <Photo key={active.title} picture={active.picture} alt={active.title} sizes="94vw" />
           <figcaption aria-live="polite">
             <span lang="en">{active.title}</span>

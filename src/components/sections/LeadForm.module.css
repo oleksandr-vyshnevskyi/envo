@@ -33,9 +33,45 @@
 
 .field input[aria-invalid='true'] {
   border-color: var(--error);
+  animation: shake 0.4s ease;
+}
+
+@keyframes shake {
+  20%,
+  60% {
+    transform: translateX(-5px);
+  }
+
+  40%,
+  80% {
+    transform: translateX(5px);
+  }
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}
+
+@keyframes spin {
+  to {
+    rotate: 360deg;
+  }
+}
+
+.sent > * {
+  animation: appear 0.6s var(--ease) backwards;
+}
+
+.sent > :last-child {
+  animation-delay: 0.12s;
 }
 
 .error {
+  display: block;
+  padding-top: 4px;
   color: var(--error);
 }
 
@@ -45,6 +81,7 @@
   border-radius: 6px;
   font-size: 18px;
   line-height: 1.4;
+  animation: appear 0.45s var(--ease);
 }
 
 .alert strong {
@@ -72,6 +109,19 @@
 .submit[aria-disabled='true'] {
   background: var(--sky);
   cursor: default;
+}
+
+.submit[aria-disabled='true']::after {
+  content: '';
+  display: inline-block;
+  width: 0.85em;
+  height: 0.85em;
+  margin-left: 0.6em;
+  border: 3px solid var(--ink);
+  border-right-color: transparent;
+  border-radius: 50%;
+  vertical-align: -0.08em;
+  animation: spin 0.8s linear infinite;
 }
 
 .legal {

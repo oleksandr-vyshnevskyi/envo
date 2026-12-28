@@ -66,8 +66,42 @@
   touch-action: pan-y pinch-zoom;
 }
 
+.dialog,
+.dialog::backdrop {
+  opacity: 0;
+  transition:
+    opacity 0.3s var(--ease),
+    display 0.3s allow-discrete,
+    overlay 0.3s allow-discrete;
+}
+
 .dialog::backdrop {
   background: rgb(7 24 34 / 94%);
+}
+
+.dialog[open],
+.dialog[open]::backdrop {
+  opacity: 1;
+}
+
+.dialog .view {
+  scale: 0.95;
+  transition: scale 0.45s var(--ease);
+}
+
+.dialog[open] .view {
+  scale: 1;
+}
+
+@starting-style {
+  .dialog[open],
+  .dialog[open]::backdrop {
+    opacity: 0;
+  }
+
+  .dialog[open] .view {
+    scale: 0.95;
+  }
 }
 
 .view {

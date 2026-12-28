@@ -1,20 +1,23 @@
 'use client'
 
 import Link from 'next/link'
-import { useState } from 'react'
+import { useRef, useState } from 'react'
 
 import { useCopy } from '@/components/CopyProvider'
 import { Chips } from '@/components/ui/Chips'
 import { Photo } from '@/components/ui/Photo'
 import { Stars } from '@/components/ui/Stars'
 import type { TeacherView } from '@/lib/data'
+import { useEntrance } from '@/lib/useEntrance'
 
 import styles from './TeacherList.module.css'
 
 export const TeacherList = ({ teachers }: { teachers: TeacherView[] }) => {
   const { copy: texts, routes } = useCopy()
   const { teachers: copy, actions } = texts
+  const listRef = useRef<HTMLElement>(null)
   const [need, setNeed] = useState('')
+  useEntrance(listRef, need)
   const filters = copy.filters.filter(
     ({ value }) => !value || teachers.some(({ needs }) => needs.includes(value)),
   )
@@ -26,7 +29,7 @@ export const TeacherList = ({ teachers }: { teachers: TeacherView[] }) => {
         <p>{copy.lead}</p>
         <Chips label={copy.filter} items={filters} value={need} onChange={setNeed} />
       </section>
-      <section aria-label={copy.list} aria-live="polite" className={styles.list}>
+      <section ref={listRef} aria-label={copy.list} aria-live="polite" className={styles.list}>
         {visible.map((teacher) => (
           <article key={teacher.slug}>
             <div className={styles.frame}>

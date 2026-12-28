@@ -78,6 +78,27 @@
   left: 26px;
 }
 
+.step[aria-expanded='true'] .caption {
+  animation: appear 0.6s var(--ease);
+}
+
+.step[aria-expanded='false'] .caption {
+  animation: settle 0.6s var(--ease);
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+}
+
+@keyframes settle {
+  from {
+    opacity: 0;
+  }
+}
+
 .name {
   display: block;
   font-family: var(--display);
@@ -118,9 +139,14 @@
     height: 460px;
   }
 
+  .photo,
+  .step::after {
+    transition: opacity 0.5s var(--ease);
+  }
+
   .step[aria-expanded='false'] .photo,
   .step[aria-expanded='false']::after {
-    display: none;
+    opacity: 0;
   }
 
   .number {

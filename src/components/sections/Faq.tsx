@@ -2,6 +2,7 @@ import { getCopy, type Locale } from '@/content'
 import { getFaq, getSettings } from '@/lib/data'
 
 import styles from './Faq.module.css'
+import { FaqItem } from './FaqItem'
 
 export const Faq = async ({ page, locale }: { page: 'kursy' | 'lekcja'; locale: Locale }) => {
   const { faq: copy, actions } = getCopy(locale)
@@ -29,10 +30,7 @@ export const Faq = async ({ page, locale }: { page: 'kursy' | 'lekcja'; locale: 
         {columns.map((column) => (
           <div key={column[0].id} className={styles.column}>
             {column.map(({ id, question, answer }) => (
-              <details key={id}>
-                <summary>{question}</summary>
-                <p>{answer}</p>
-              </details>
+              <FaqItem key={id} question={question} answer={answer} />
             ))}
           </div>
         ))}
