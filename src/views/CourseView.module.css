@@ -1,0 +1,7 @@
+.reviews {
+  padding: max(76px, calc(7.4 * var(--u))) var(--gutter) 0;
+}
+
+.reviews h2 {
+  margin-bottom: max(28px, calc(3 * var(--u)));
+}

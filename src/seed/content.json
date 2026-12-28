@@ -1,0 +1,956 @@
+{
+  "teachers": [
+    {
+      "slug": "asya",
+      "name": "Asya",
+      "nameWith": "Asyą",
+      "nameWhom": "Asyę",
+      "photo": "asya.jpg",
+      "focal": [
+        62,
+        26
+      ],
+      "cutout": "asya-portret.webp",
+      "quote": "Mistakes are welcome here.",
+      "focus": "Założycielka ENVO, uczy od A1 do C1",
+      "summary": "Prowadzi szkołę od 2021 roku. Układa plan pod cel, tempo i charakter ucznia, a na lekcjach liczy się spokój i żywa rozmowa.",
+      "lead": "Angielski to nie poziomy. Chodzi o to, żebyś mówił pewnie i używał języka w prawdziwym życiu.",
+      "bio": "Mam na imię Asya. Założyłam ENVO English Academy (English – New Valuable Opportunities) i uczę angielskiego od ponad 4 lat. Pracuję z nastolatkami i dorosłymi, od poziomu A1 do zaawansowanego C1. Mój poziom C1 potwierdza międzynarodowy certyfikat. Przez te lata wypracowałam własne podejście: łączę systematyczność, nowoczesne metody, praktykę i indywidualną pracę z każdym uczniem.\n\nAngielski to dla mnie dużo więcej niż gramatyka, słówka czy poziom. To narzędzie, które otwiera nowe możliwości: studia za granicą, karierę, podróże, nowych ludzi i swobodę w każdym anglojęzycznym miejscu. Dlatego moim celem nie jest samo przekazanie wiedzy. Chcę, żeby uczniowie używali angielskiego swobodnie, naturalnie i pewnie w prawdziwym życiu.\n\nJestem przekonana, że skuteczna nauka wymaga indywidualnego podejścia. Każdy ma własne cele, tempo, mocne strony i trudności, więc dopasowuję program, materiały i formę zajęć. Korzystam z nowoczesnych materiałów, zadań interaktywnych i podejścia komunikacyjnego. Szczególną uwagę poświęcam mówieniu, rozumieniu żywego języka i pokonaniu bariery językowej.\n\nOsobną częścią mojej pracy jest przygotowanie do egzaminów krajowych i międzynarodowych: NMT, EVI, IELTS, TOEFL, FCE, CEFR, PTE i CAE. Pomagam zrozumieć strukturę egzaminu, opanować potrzebne strategie, przepracować słabsze strony i spokojnie iść po wynik.\n\nStale się rozwijam: poznaję nowe podejścia do nauczania, regularnie rozmawiam z native speakerami i dbam o to, żeby nauka w ENVO odpowiadała aktualnym standardom.\n\nBardzo ważna jest dla mnie atmosfera na zajęciach. Chcę, żeby uczniowie nie bali się popełniać błędów, zadawać pytań, mówić, co myślą, i próbować nowych rzeczy. Nauka nie powinna być źródłem stresu, tylko miejscem, w którym czujesz wsparcie, widzisz postęp i nabierasz pewności siebie.\n\nTworząc ENVO, chciałam zbudować coś więcej niż szkołę online: nowoczesną przestrzeń, w której łączą się jakość, profesjonalizm, indywidualne podejście i swobodna komunikacja. Wierzę, że angielski może zmienić życie, poszerzyć horyzonty i dać wolność wyboru własnej drogi.\n\nMoja główna zasada: ze mną uczysz się lekko i spokojnie, nie boisz się błędów i zawsze masz dokąd rosnąć.",
+      "facts": [
+        {
+          "label": "Poziomy",
+          "value": "A1 do C1"
+        },
+        {
+          "label": "Dla kogo",
+          "value": "Nastolatki i dorośli"
+        },
+        {
+          "label": "Egzaminy",
+          "value": "IELTS, TOEFL, FCE, CAE, PTE, NMT, EVI"
+        },
+        {
+          "label": "Doświadczenie",
+          "value": "Ponad 4 lata"
+        }
+      ],
+      "needs": [
+        "rozmowa",
+        "egzaminy"
+      ],
+      "exams": "IELTS, TOEFL, FCE, CAE, PTE, NMT, EVI",
+      "certificates": [
+        [
+          "cert-asya-cambridge.jpg",
+          "Cambridge C1 Advanced, 2024"
+        ],
+        [
+          "cert-asya-advanced.jpg",
+          "Study Academy, Advanced, 2025"
+        ],
+        [
+          "cert-asya-upper-intermediate.jpg",
+          "Study Academy, Upper-Intermediate Plus, 2024"
+        ]
+      ],
+      "offline": {
+        "title": "Lekcja na żywo w Warszawie",
+        "minutes": 60,
+        "amountUah": 812,
+        "amount": 70,
+        "amountUsd": 18,
+        "amountEur": 16
+      },
+      "pagePhoto": "asya-storinka.webp"
+    },
+    {
+      "slug": "alevtyna",
+      "name": "Alewtyna",
+      "nameWith": "Alewtyną",
+      "nameWhom": "Alewtynę",
+      "photo": "alevtyna.jpg",
+      "focal": [
+        52,
+        30
+      ],
+      "cutout": "alevtyna-portret.webp",
+      "quote": "",
+      "focus": "Żywy, współczesny angielski bez stresu",
+      "summary": "Około 7 lat doświadczenia, wykształcenie filologiczne i poziom C1. Na jej lekcjach można spokojnie pić herbatę, rozmawiać, żartować i uczyć się we własnym tempie.",
+      "lead": "Angielski to przede wszystkim komfort, wsparcie i brak strachu przed błędem.",
+      "bio": "Uczę angielskiego od około 7 lat i mam duże doświadczenie w pracy z uczniami w różnym wieku i na różnych poziomach. Wielu osobom pomogłam poprawić angielski, pokonać barierę językową i pewniej używać języka w nauce i na co dzień.\n\nMam wyższe wykształcenie filologiczne i potwierdzony poziom C1, który uzyskałam w 2024 roku.\n\nWiem, że wielu osobom nauka języka kojarzy się ze stresem: strach powiedzieć coś nie tak, zapomnieć słowa albo zrobić błąd gramatyczny. Na moich zajęciach nie musisz się tego bać. Możemy spokojnie pić herbatę, rozmawiać, żartować i uczyć się w Twoim tempie. Błędy to normalna i potrzebna część nauki, więc pomagam je zrozumieć i krok po kroku pozbyć się strachu przed mówieniem.\n\nAngielski jest częścią mojej codzienności: oglądam filmy, słucham podcastów, czytam. Dlatego chcę pokazywać nie tylko reguły z podręcznika, ale też żywy, współczesny język, którym ludzie naprawdę mówią każdego dnia. Gramatykę też ćwiczymy, jeśli potrzebujesz jej do pracy, nauki albo własnych celów.",
+      "facts": [
+        {
+          "label": "Doświadczenie",
+          "value": "Około 7 lat"
+        },
+        {
+          "label": "Poziom",
+          "value": "C1"
+        },
+        {
+          "label": "Wykształcenie",
+          "value": "Filologia"
+        },
+        {
+          "label": "Styl",
+          "value": "Rozmowa, współczesny język i spokojne tempo"
+        }
+      ],
+      "needs": [
+        "rozmowa"
+      ],
+      "exams": "",
+      "certificates": [
+        [
+          "cert-alevtyna-arizona.jpg",
+          "Arizona State University, Teach English Now!, 2023"
+        ],
+        [
+          "cert-alevtyna-lesson-planning.jpg",
+          "Grade University, The Basics of Lesson Planning, 2024"
+        ],
+        [
+          "cert-alevtyna-nmt.jpg",
+          "NMT Preparation, 2024"
+        ],
+        [
+          "cert-alevtyna-adults.jpg",
+          "Individual Programme for Adults, 2023"
+        ],
+        [
+          "cert-alevtyna-tutors-forum.jpg",
+          "Tutor’s Forum IX, 2023"
+        ],
+        [
+          "cert-alevtyna-new-faces.jpg",
+          "Grade Teacher Talks: New Faces, 2023"
+        ],
+        [
+          "cert-alevtyna-it.jpg",
+          "Teaching English for IT, 2023"
+        ],
+        [
+          "cert-alevtyna-experience.jpg",
+          "How Our Learning Experience Interferes with Our Teaching, 2021"
+        ]
+      ],
+      "pagePhoto": "alevtyna-storinka.webp"
+    },
+    {
+      "slug": "olena",
+      "name": "Olena",
+      "nameWith": "Oleną",
+      "nameWhom": "Olenę",
+      "photo": "olena.jpg",
+      "focal": [
+        62,
+        30
+      ],
+      "cutout": "olena-portret.webp",
+      "quote": "English for life, travel and work.",
+      "focus": "Business i Financial English",
+      "summary": "12 lat doświadczenia i dwa dyplomy: z filologii i z finansów. Znajduje podejście i program dla konkretnej osoby, a zamiast suchego podręcznika daje żywy język.",
+      "lead": "Nawet gramatyka może być ciekawa, jeśli tłumaczysz ją lekko i na sytuacjach z życia.",
+      "bio": "Uczę angielskiego od 12 lat i mam dwa dyplomy: z filologii i z finansów. Pracuję z nastolatkami i dorosłymi na różnych poziomach, od A1 do C1.\n\nNajlepiej wychodzi mi znalezienie podejścia i programu dla konkretnej osoby. Na moich lekcjach nie ma „suchego” angielskiego z podręcznika. Jest żywy język, pewna rozmowa i praktyka, z której od razu skorzystasz w życiu, pracy albo na studiach.\n\nDorosłym dopasowuję program do celu, tempa i charakteru: angielski do pracy, podróży, przeprowadzki, międzynarodowego środowiska albo po prostu dla siebie.\n\nProwadzę też Business English i Financial English. Jeśli chcesz porozmawiać po angielsku o inflacji, polityce pieniężnej albo stopach procentowych, dobrze trafiłeś. Na wyższych poziomach to szczególnie cenne, bo zajęcia dają nie tylko język, ale i treść.\n\nZ dziećmi uczymy się przez zabawę. Nastolatkom proponuję nowoczesny, interaktywny format, który podtrzymuje zainteresowanie, rozwija mówienie i dodaje pewności siebie.",
+      "facts": [
+        {
+          "label": "Doświadczenie",
+          "value": "12 lat"
+        },
+        {
+          "label": "Specjalizacja",
+          "value": "Business i Financial English"
+        },
+        {
+          "label": "Dla kogo",
+          "value": "Dzieci, nastolatki i dorośli"
+        },
+        {
+          "label": "Wykształcenie",
+          "value": "Finanse i filologia"
+        }
+      ],
+      "needs": [
+        "rozmowa",
+        "biznes",
+        "dzieci"
+      ],
+      "exams": "",
+      "certificates": [],
+      "pagePhoto": "olena-storinka.webp"
+    },
+    {
+      "slug": "marina",
+      "name": "Marina",
+      "nameWith": "Mariną",
+      "nameWhom": "Marinę",
+      "photo": "marina.jpg",
+      "focal": [
+        45,
+        24
+      ],
+      "cutout": "marina-portret.webp",
+      "quote": "Better English, brighter opportunities.",
+      "focus": "Mówienie, wymowa i angielski z Anglii",
+      "summary": "Ponad 5 lat doświadczenia i C1 potwierdzone przez IELTS Academic. Przez rok mieszkała i studiowała w Anglii. Uczy dzieci, nastolatków i dorosłych.",
+      "lead": "Uczeń nie jest u mnie słuchaczem, tylko aktywnym uczestnikiem lekcji.",
+      "bio": "Cześć! Mam na imię Marina i od ponad 5 lat pomagam uczniom uczyć się angielskiego i pewniej używać go w prawdziwym życiu. Mój poziom to C1, potwierdzony przez IELTS Academic. Zdałam też egzamin ESOL.\n\nZ zawodu jestem specjalistką w dziedzinie sztuk audiowizualnych. Przez rok mieszkałam w Anglii, gdzie studiowałam na rocznym kursie w swojej specjalności. Codzienny kontakt z językiem pomógł mi go udoskonalić i swobodnie używać w rozmowie.\n\nŁączę gramatykę, słownictwo, mówienie i zadania praktyczne, żeby angielski stał się narzędziem do prawdziwej rozmowy. Program i formę dobieram do celu i poziomu ucznia: podróże i codzienność, praca i nauka, konwersacje albo przygotowanie do egzaminu.\n\nWażna jest dla mnie dobra atmosfera, w której nie strach popełnić błąd, zadać pytanie i spróbować powiedzieć więcej. Systematyczność, regularna praktyka i ciekawe tematy dają stały postęp i pewność w angielskim.",
+      "facts": [
+        {
+          "label": "Doświadczenie",
+          "value": "Ponad 5 lat"
+        },
+        {
+          "label": "Certyfikat",
+          "value": "IELTS Academic, C1"
+        },
+        {
+          "label": "Dla kogo",
+          "value": "Dzieci, nastolatki i dorośli"
+        },
+        {
+          "label": "Doświadczenie za granicą",
+          "value": "Rok życia i nauki w Anglii"
+        }
+      ],
+      "needs": [
+        "rozmowa",
+        "egzaminy",
+        "dzieci"
+      ],
+      "exams": "",
+      "certificates": [
+        [
+          "cert-marina-ielts.jpg",
+          "IELTS Academic, C1, 2019"
+        ],
+        [
+          "cert-marina-languagecert.jpg",
+          "LanguageCert ESOL International, B2, 2023"
+        ]
+      ],
+      "pagePhoto": "marina-krislo.webp"
+    },
+    {
+      "slug": "alina",
+      "name": "Alina",
+      "nameWith": "Aliną",
+      "nameWhom": "Alinę",
+      "photo": "alina.jpg",
+      "focal": [
+        50,
+        26
+      ],
+      "cutout": "alina-bez-tla.webp",
+      "quote": "Fall in love with English.",
+      "focus": "General i Business English, NMT",
+      "summary": "Poziom C1 i ponad 3 lata pracy z uczniami. Łączy gramatykę, mówienie i słuchanie, a lekcję dopasowuje do Twoich zainteresowań.",
+      "lead": "Pomagam nie tylko uczyć się zasad, ale czuć się pewnie w prawdziwej rozmowie.",
+      "bio": "Uczę od ponad 3 lat, prowadzę General i Business English oraz przygotowuję do NMT. Bez wkuwania: chcę, żebyś rozumiał język i umiał go użyć.\n\nStudiuję lingwistykę na KPI, uczyłam się też na europejskiej uczelni. Regularnie rozmawiam z native speakerami, dlatego na lekcjach pracujemy na żywym, współczesnym angielskim.\n\nKażde zajęcia dopasowuję do poziomu, celu i zainteresowań. Dla jednych ważna jest swobodna rozmowa, dla innych gramatyka albo pewność na rozmowie o pracę.",
+      "facts": [
+        {
+          "label": "Poziom",
+          "value": "C1"
+        },
+        {
+          "label": "Specjalizacja",
+          "value": "General English, Business English, Speaking"
+        },
+        {
+          "label": "Egzaminy",
+          "value": "NMT"
+        },
+        {
+          "label": "Doświadczenie",
+          "value": "Ponad 3 lata"
+        }
+      ],
+      "needs": [
+        "rozmowa",
+        "egzaminy",
+        "biznes"
+      ],
+      "exams": "NMT",
+      "visible": false,
+      "certificates": []
+    },
+    {
+      "slug": "anastazja",
+      "name": "Anastazja",
+      "nameWith": "Anastazją",
+      "nameWhom": "Anastazję",
+      "photo": "anastazja.jpg",
+      "focal": [
+        50,
+        26
+      ],
+      "cutout": "anastazja-bez-tla.webp",
+      "quote": "Structured learning with a human touch.",
+      "focus": "Jasna struktura i IELTS na C1",
+      "summary": "Zaczyna od celu i osobistego planu. Dużo praktyki, książki, seriale i gry zamiast wkuwania, do tego regularny feedback.",
+      "lead": "Jasny program i pełne dopasowanie do Ciebie. Widzisz postęp i wiesz, nad czym pracować dalej.",
+      "bio": "Mam międzynarodowy certyfikat IELTS na poziomie C1. Zanim zaczniemy, ustalamy Twój poziom i cel: kariera, przeprowadzka, studia, egzamin albo swobodna rozmowa. Na tej podstawie powstaje osobisty plan.\n\nSkupiam się na praktyce, nie tylko na regułach. Rozmawiamy o codzienności, książkach, filmach, serialach i grach, a do tego dochodzą zadania interaktywne i elementy grywalizacji.\n\nPo lekcjach tańczę, czytam fantastykę i kryminały, oglądam seriale, czasem gram i rysuję. Dzięki temu łatwo znajdujemy wspólny temat.",
+      "facts": [
+        {
+          "label": "Certyfikat",
+          "value": "IELTS C1"
+        },
+        {
+          "label": "Specjalizacja",
+          "value": "Speaking, Grammar, Business"
+        },
+        {
+          "label": "Egzaminy",
+          "value": "IELTS"
+        },
+        {
+          "label": "Styl",
+          "value": "Jasna struktura i regularny feedback"
+        }
+      ],
+      "needs": [
+        "rozmowa",
+        "egzaminy",
+        "biznes",
+        "dzieci"
+      ],
+      "exams": "IELTS",
+      "visible": false,
+      "certificates": []
+    }
+  ],
+  "reviews": [
+    {
+      "text": "Po miesiącu widzę większy postęp niż przez pół roku z innym korepetytorem. Wreszcie mówię swobodnie!",
+      "author": "Uczennica",
+      "course": "General English",
+      "teacher": "asya",
+      "language": "pl",
+      "onHome": true,
+      "courses": [
+        "rozmowa"
+      ]
+    },
+    {
+      "text": "Mój poziom tak się podniósł, że spokojnie rozmawiam i piszę teksty. DZIĘKUJĘ!",
+      "author": "Uczennica",
+      "course": "Mówienie i pisanie",
+      "teacher": "asya",
+      "language": "pl",
+      "onHome": false,
+      "courses": []
+    },
+    {
+      "text": "Bardzo dziękuję! Tyle tematów sobie przypomniałam. Teraz wszystko przychodzi o wiele łatwiej.",
+      "author": "Uczennica",
+      "course": "Gramatyka",
+      "teacher": "asya",
+      "language": "pl",
+      "onHome": false,
+      "courses": []
+    },
+    {
+      "text": "Wielkie dzięki! Alinie bardzo podobają się wasze lekcje.",
+      "author": "Mama uczennicy",
+      "course": "Angielski dla dzieci",
+      "teacher": "asya",
+      "language": "pl",
+      "onHome": false,
+      "courses": []
+    },
+    {
+      "text": "Lekcja była naprawdę ciekawa i w miłej atmosferze. Było dużo praktyki mówienia. Na pewno chcę kontynuować!",
+      "author": "Uczennica",
+      "course": "Lekcja próbna",
+      "teacher": "alina",
+      "language": "pl",
+      "onHome": false,
+      "courses": []
+    },
+    {
+      "text": "Córka mówi, że zajęcia są ciekawe i treściwe. Z radością czeka na każdą lekcję i ma świetne wyniki.",
+      "author": "Mama uczennicy",
+      "course": "",
+      "teacher": "alina",
+      "language": "pl",
+      "onHome": true,
+      "courses": [
+        "dzieci"
+      ]
+    },
+    {
+      "text": "Każda lekcja przynosi nową wiedzę. Mogę już swobodnie wyrażać myśli po angielsku. Jest Pani najlepszą nauczycielką!",
+      "author": "Uczennica",
+      "course": "General English",
+      "teacher": "alina",
+      "language": "pl",
+      "onHome": false,
+      "courses": [
+        "rozmowa"
+      ]
+    },
+    {
+      "text": "Bardzo podoba mi się Pani podejście i uważność. Zajęcia są efektywne, a tematy aktualne.",
+      "author": "Uczennica",
+      "course": "",
+      "teacher": "alina",
+      "language": "pl",
+      "onHome": false,
+      "courses": []
+    },
+    {
+      "text": "Świetna atmosfera, dużo praktyki. Ciągle mówimy i uczymy się wyrażać myśli. Nie ma wkuwania, jest praktyka.",
+      "author": "Uczennica",
+      "course": "Konwersacje",
+      "teacher": "anastazja",
+      "language": "pl",
+      "onHome": true,
+      "courses": [
+        "rozmowa"
+      ]
+    },
+    {
+      "text": "Lekcje nie są nudne, za każdym razem nowy temat. Gramatyka podawana porcjami. Ciekawie i pouczająco!",
+      "author": "Uczeń",
+      "course": "",
+      "teacher": "anastazja",
+      "language": "pl",
+      "onHome": false,
+      "courses": []
+    },
+    {
+      "text": "Bardzo przystępnie tłumaczy Pani materiał i tworzy miłą atmosferę. Dzięki Pani czuję postęp i więcej pewności siebie.",
+      "author": "Uczennica",
+      "course": "",
+      "teacher": "anastazja",
+      "language": "pl",
+      "onHome": true,
+      "courses": []
+    },
+    {
+      "text": "Tak, pierwsze zajęcia bardzo mi się podobały, Anastazja to wspaniała nauczycielka!",
+      "author": "Uczennica",
+      "course": "Lekcja próbna",
+      "teacher": "anastazja",
+      "language": "pl",
+      "onHome": false,
+      "courses": []
+    },
+    {
+      "text": "Córka chętnie chodzi na lekcje, bardzo podoba jej się nauka przez zabawę. Anastazja to bardzo dobra nauczycielka, dziękuję.",
+      "author": "Mama uczennicy",
+      "course": "",
+      "teacher": "anastazja",
+      "language": "pl",
+      "onHome": false,
+      "courses": [
+        "dzieci"
+      ]
+    },
+    {
+      "text": "To teraz moja ulubiona nauczycielka! Tak dobrze tłumaczy mi gramatykę, że idzie jak z płatka. Wielkie dzięki!",
+      "author": "Uczennica",
+      "course": "",
+      "teacher": "anastazja",
+      "language": "pl",
+      "onHome": false,
+      "courses": []
+    },
+    {
+      "text": "Dima pokonał barierę w mówieniu dzięki Pani. Na pewno jeszcze wrócimy!",
+      "author": "Mama Dimy",
+      "course": "",
+      "teacher": "olena",
+      "language": "pl",
+      "onHome": true,
+      "courses": [
+        "dzieci"
+      ]
+    },
+    {
+      "text": "Thanks to you I improved my English. I can speak and understand! I will miss you. Keep in touch!",
+      "author": "Yuliia",
+      "course": "General English",
+      "teacher": "olena",
+      "language": "en",
+      "onHome": true,
+      "courses": [
+        "rozmowa"
+      ]
+    },
+    {
+      "text": "Dziękuję, pokochałam angielski! Wreszcie będzie porządna ocena na koniec roku. Jesteś super!",
+      "author": "Uczennica",
+      "course": "",
+      "teacher": "olena",
+      "language": "pl",
+      "onHome": false,
+      "courses": [
+        "dzieci"
+      ]
+    },
+    {
+      "text": "You are the best teacher for me! Thanks for teaching such a lazy boy.",
+      "author": "Maks",
+      "course": "General English",
+      "teacher": "olena",
+      "language": "en",
+      "onHome": false,
+      "courses": []
+    },
+    {
+      "text": "Bardzo mi się podobało! Czuć poziom i doświadczenie. Energia nauczycielki jest super. Od razu włączyłem się na 95%. Dawno nie miałem takiej praktyki.",
+      "author": "Uczeń",
+      "course": "",
+      "teacher": "asya",
+      "language": "pl",
+      "onHome": true,
+      "courses": [
+        "rozmowa",
+        "biznes"
+      ]
+    },
+    {
+      "text": "Pisałam właśnie próbne NMT i wyszło 166! Bardzo dobrze poszedł mi blok 17–22, nawet w gramatyce prawie nie zrobiłam błędów. Jestem bardzo zadowolona, ogromne dzięki!",
+      "author": "Uczennica",
+      "course": "Przygotowanie do NMT",
+      "teacher": "asya",
+      "language": "pl",
+      "onHome": false,
+      "courses": [
+        "egzaminy"
+      ]
+    },
+    {
+      "text": "Z całego serca będę Cię wszystkim polecać. Twoje lekcje są najlepsze, wszystko jest jasne i zrozumiałe.",
+      "author": "Uczennica",
+      "course": "",
+      "teacher": "asya",
+      "language": "pl",
+      "onHome": false,
+      "courses": []
+    },
+    {
+      "text": "Bardzo dziękuję za kurs gramatyki! Powtórzyłam wszystko, co chciałam, i wszystko było bardzo zrozumiałe. Chcę uczyć się dalej.",
+      "author": "Uczennica",
+      "course": "Gramatyka",
+      "teacher": "asya",
+      "language": "pl",
+      "onHome": false,
+      "courses": []
+    },
+    {
+      "text": "Dziękuję mojej nauczycielce za wsparcie. Bardzo lubię się z nią uczyć i chcę dodać jeszcze jeden dzień lekcji.",
+      "author": "Uczennica",
+      "course": "",
+      "teacher": "asya",
+      "language": "pl",
+      "onHome": false,
+      "courses": []
+    },
+    {
+      "text": "Wszystko jest po prostu wow. Taka wygodna platforma, a wszystkie lekcje takie ciekawe!",
+      "author": "Uczennica",
+      "course": "",
+      "teacher": "asya",
+      "language": "pl",
+      "onHome": false,
+      "courses": []
+    },
+    {
+      "text": "Wspaniała młoda specjalistka, tłumaczy przystępnie i zrozumiale. Uczy się z nią prosto i lekko, lekcja mija jednym tchem.",
+      "author": "Chrystyna",
+      "course": "",
+      "teacher": "alevtyna",
+      "language": "pl",
+      "onHome": true,
+      "courses": [
+        "rozmowa"
+      ]
+    },
+    {
+      "text": "Już drugi raz mam szczęście do nauczyciela. Alewtyna jest bardzo uważna, uwzględnia wszystkie moje prośby i zadaje świetne prace domowe.",
+      "author": "Żenia",
+      "course": "",
+      "teacher": "alevtyna",
+      "language": "pl",
+      "onHome": true,
+      "courses": []
+    },
+    {
+      "text": "Ala jest po prostu amazing, uwielbiam ją! Zajęć było niewiele, ale już po pierwszych chciałam do niej wrócić.",
+      "author": "Uczennica",
+      "course": "",
+      "teacher": "alevtyna",
+      "language": "pl",
+      "onHome": false,
+      "courses": [
+        "rozmowa"
+      ]
+    },
+    {
+      "text": "Osobne podziękowania za nauczycielkę! Alewtyna jest cudowna, miła i szczera. Czuć, że naprawdę przejmuje się uczniami.",
+      "author": "Uczennica",
+      "course": "",
+      "teacher": "alevtyna",
+      "language": "pl",
+      "onHome": false,
+      "courses": []
+    },
+    {
+      "text": "Cudownie! Ala bardzo mi się spodobała, jest świetna, to prawdziwa profesjonalistka.",
+      "author": "Jana",
+      "course": "",
+      "teacher": "alevtyna",
+      "language": "pl",
+      "onHome": false,
+      "courses": []
+    },
+    {
+      "text": "Podobała mi się praca nad wymową, a innych też zaczęłam lepiej rozumieć. Jest dużo praktyki, więc aktywniej korzystam z tego, co już umiem.",
+      "author": "Uczennica",
+      "course": "Wymowa",
+      "teacher": "marina",
+      "language": "pl",
+      "onHome": true,
+      "courses": [
+        "rozmowa"
+      ]
+    },
+    {
+      "text": "Staram się regularnie brać lekcje i przez 8 miesięcy zrobiłam duży postęp. Poprawiła się gramatyka, wszystko się uporządkowało. Miła, swobodna atmosfera.",
+      "author": "Uczennica",
+      "course": "",
+      "teacher": "marina",
+      "language": "pl",
+      "onHome": false,
+      "courses": []
+    },
+    {
+      "text": "Dziękujemy za lekcję, Danielowi bardzo się spodobała!",
+      "author": "Mama Daniela",
+      "course": "",
+      "teacher": "olena",
+      "language": "pl",
+      "onHome": false,
+      "courses": [
+        "dzieci"
+      ]
+    }
+  ],
+  "prices": [
+    {
+      "name": "Indywidualnie",
+      "description": "Jeden na jeden, program pod Twój cel i tempo.",
+      "rates": [
+        {
+          "minutes": 60,
+          "amountUah": 550,
+          "amount": 47,
+          "amountUsd": 12,
+          "amountEur": 11
+        },
+        {
+          "minutes": 90,
+          "amountUah": 700,
+          "amount": 60,
+          "amountUsd": 16,
+          "amountEur": 14
+        }
+      ],
+      "onHome": true,
+      "photo": "indywidualnie.jpg",
+      "focal": [
+        50,
+        40
+      ],
+      "kind": "individual"
+    },
+    {
+      "name": "W parze",
+      "description": "Uczycie się we dwoje. Ten format uczniowie wybierają najczęściej.",
+      "rates": [
+        {
+          "minutes": 60,
+          "amountUah": 400,
+          "amount": 35,
+          "amountUsd": 9,
+          "amountEur": 8
+        },
+        {
+          "minutes": 90,
+          "amountUah": 500,
+          "amount": 43,
+          "amountUsd": 11,
+          "amountEur": 10
+        }
+      ],
+      "onHome": true,
+      "popular": true,
+      "photo": "w-parze.jpg",
+      "focal": [
+        50,
+        32
+      ],
+      "kind": "pair"
+    },
+    {
+      "name": "W grupie",
+      "description": "4–5 osób: więcej głosów, więcej rozmowy i niska cena za godzinę.",
+      "rates": [
+        {
+          "minutes": 90,
+          "amountUah": 300,
+          "amount": 26,
+          "amountUsd": 7,
+          "amountEur": 6
+        }
+      ],
+      "onHome": true,
+      "photo": "w-grupie.jpg",
+      "focal": [
+        50,
+        38
+      ],
+      "kind": "group"
+    },
+    {
+      "name": "Speaking club",
+      "description": "Sama rozmowa na zadany temat. Dobre uzupełnienie lekcji.",
+      "rates": [
+        {
+          "minutes": 40,
+          "amountUah": 200,
+          "amount": 17,
+          "amountUsd": 4,
+          "amountEur": 4
+        }
+      ],
+      "onHome": true,
+      "photo": "speaking-club.jpg",
+      "focal": [
+        50,
+        42
+      ],
+      "kind": "club"
+    },
+    {
+      "name": "Angielski specjalistyczny",
+      "description": "Biznes, biologia, medycyna, matematyka albo słownictwo Twojej branży.",
+      "rates": [
+        {
+          "minutes": 60,
+          "amountUah": 700,
+          "amount": 60,
+          "amountUsd": 16,
+          "amountEur": 14
+        },
+        {
+          "minutes": 90,
+          "amountUah": 850,
+          "amount": 73,
+          "amountUsd": 19,
+          "amountEur": 17
+        }
+      ],
+      "kind": "special"
+    },
+    {
+      "name": "Egzaminy międzynarodowe",
+      "description": "IELTS, TOEFL, FCE, CAE i inne. Strategia, format egzaminu i plan pod Twój termin.",
+      "kind": "exams",
+      "rates": [
+        {
+          "minutes": 60,
+          "amountUah": 700,
+          "amount": 60,
+          "amountUsd": 16,
+          "amountEur": 14
+        },
+        {
+          "minutes": 90,
+          "amountUah": 850,
+          "amount": 73,
+          "amountUsd": 19,
+          "amountEur": 17
+        }
+      ]
+    },
+    {
+      "name": "Przygotowanie do NMT i EVI",
+      "description": "Praca na formacie egzaminu i regularne sprawdzanie wyniku.",
+      "rates": [
+        {
+          "minutes": 60,
+          "amountUah": 600,
+          "amount": 52,
+          "amountUsd": 13,
+          "amountEur": 12
+        },
+        {
+          "minutes": 90,
+          "amountUah": 750,
+          "amount": 64,
+          "amountUsd": 17,
+          "amountEur": 15
+        }
+      ],
+      "kind": "nmt"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Czy pierwsza lekcja naprawdę jest bezpłatna?",
+      "answer": "Tak. Poznajesz nauczyciela, a my bezpłatnie sprawdzamy Twój poziom. Po lekcji decydujesz, czy chcesz kontynuować.",
+      "visible": true,
+      "pages": [
+        "kursy"
+      ]
+    },
+    {
+      "question": "Czy lekcja próbna naprawdę jest bezpłatna?",
+      "answer": "Tak. Poznajesz nauczyciela, sprawdzamy Twój poziom, a potem decydujesz, czy chcesz kontynuować.",
+      "visible": true,
+      "pages": [
+        "lekcja"
+      ]
+    },
+    {
+      "question": "Nie znam swojego poziomu. Czy to problem?",
+      "answer": "Nie. Poziom bezpłatnie sprawdzimy na lekcji próbnej.",
+      "visible": true,
+      "pages": [
+        "kursy",
+        "lekcja"
+      ]
+    },
+    {
+      "question": "Czy mogę sam wybrać nauczyciela?",
+      "answer": "Tak, powiedz nam o tym, gdy się odezwiemy. Jeśli nie masz zdania, dobierzemy osobę do Twojego celu, poziomu i godzin.",
+      "visible": true,
+      "pages": [
+        "kursy",
+        "lekcja"
+      ]
+    },
+    {
+      "question": "Ile trwa pakiet 8 lekcji?",
+      "answer": "Około miesiąca przy dwóch lekcjach w tygodniu. Za pierwszy taki pakiet płacisz mniej, a cenę znajdziesz powyżej, w pakietach lekcji.",
+      "visible": true,
+      "pages": [
+        "kursy"
+      ]
+    },
+    {
+      "question": "Gdzie odbywają się zajęcia?",
+      "answer": "Online, na Zoomie albo w Google Meet. Potrzebujesz tylko internetu, kamery i mikrofonu.",
+      "visible": true,
+      "pages": [
+        "kursy",
+        "lekcja"
+      ]
+    },
+    {
+      "question": "Jak mogę zapłacić?",
+      "answer": "",
+      "visible": false,
+      "pages": [
+        "kursy"
+      ]
+    },
+    {
+      "question": "Co, jeśli muszę odwołać lekcję?",
+      "answer": "",
+      "visible": false,
+      "pages": [
+        "kursy",
+        "lekcja"
+      ]
+    },
+    {
+      "question": "Ile trwa lekcja próbna?",
+      "answer": "",
+      "visible": false,
+      "pages": [
+        "lekcja"
+      ]
+    },
+    {
+      "question": "Czy mogę zacząć od zera?",
+      "answer": "Tak. Uczymy od pierwszych słów do C1, a na lekcji próbnej mówisz tyle, ile umiesz.",
+      "visible": true,
+      "pages": [
+        "lekcja"
+      ]
+    },
+    {
+      "question": "Czy uczycie też dzieci?",
+      "answer": "Tak. Zajęcia z dziećmi i nastolatkami prowadzą Olena i Marina. Z młodszymi uczymy się przez zabawę.",
+      "visible": true,
+      "pages": [
+        "lekcja"
+      ]
+    },
+    {
+      "question": "Ile kosztują kolejne lekcje?",
+      "answer": "To zależy od formatu. Aktualne ceny i pakiety znajdziesz na stronie „Kursy i cennik”.",
+      "visible": true,
+      "pages": [
+        "lekcja"
+      ]
+    }
+  ],
+  "settings": {
+    "phone": "+380 97 388 01 13",
+    "telegram": "https://t.me/Envo_EnglishAcademy",
+    "instagram": "https://www.instagram.com/envo.englishacademy",
+    "tiktok": "https://www.tiktok.com/@envo.englishacademy",
+    "packages": [
+      {
+        "lessons": 4,
+        "amountUah": 2200,
+        "amount": 188,
+        "amountUsd": 48,
+        "amountEur": 44
+      },
+      {
+        "lessons": 6,
+        "amountUah": 3300,
+        "amount": 282,
+        "amountUsd": 72,
+        "amountEur": 66
+      },
+      {
+        "lessons": 8,
+        "amountUah": 4000,
+        "amount": 342,
+        "amountUsd": 87,
+        "amountEur": 80,
+        "firstOnly": true,
+        "before": {
+          "amountUah": 4400,
+          "amount": 376,
+          "amountUsd": 96,
+          "amountEur": 88
+        }
+      },
+      {
+        "lessons": 10,
+        "amountUah": 5500,
+        "amount": 470,
+        "amountUsd": 120,
+        "amountEur": 110,
+        "freeLessons": 1
+      },
+      {
+        "lessons": 12,
+        "amountUah": 6600,
+        "amount": 564,
+        "amountUsd": 144,
+        "amountEur": 132,
+        "freeLessons": 1
+      }
+    ]
+  }
+}

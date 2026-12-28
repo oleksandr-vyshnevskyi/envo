@@ -1,0 +1,40 @@
+.section {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 30px calc(5 * var(--u));
+  padding: max(52px, calc(5 * var(--u))) var(--gutter);
+  background: var(--ink);
+  color: var(--white);
+}
+
+.offers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 26px calc(6 * var(--u));
+  font-size: 20px;
+}
+
+.offers strong {
+  display: block;
+  margin-bottom: 10px;
+  font-family: var(--display);
+  font-size: clamp(72px, calc(8 * var(--u)), 150px);
+  font-weight: 800;
+  line-height: 0.86;
+}
+
+.offers span {
+  display: block;
+  color: var(--sky);
+}
+
+.more {
+  max-width: 380px;
+  font-size: 20px;
+}
+
+.more p {
+  margin-bottom: 18px;
+}

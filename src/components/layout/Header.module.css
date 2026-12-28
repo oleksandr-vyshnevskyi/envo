@@ -1,0 +1,142 @@
+.header {
+  position: absolute;
+  z-index: 4;
+  top: 0;
+  right: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 24px var(--gutter);
+  color: var(--white);
+}
+
+:global(body:has([data-hero='light'])) .header {
+  color: var(--ink);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: inherit;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.1;
+  text-decoration: none;
+}
+
+.logo:hover {
+  color: inherit;
+}
+
+.toggle {
+  display: none;
+  min-height: 48px;
+  padding: 0 20px;
+  border: 0;
+  border-radius: 6px;
+  background: var(--white);
+  color: var(--ink);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+:global(body:has([data-hero='light'])) .toggle {
+  background: var(--ink);
+  color: var(--white);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: clamp(18px, calc(2.3 * var(--u)), 36px);
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.nav > a {
+  padding: 10px 0;
+  color: inherit;
+  text-decoration: none;
+  background: linear-gradient(currentcolor, currentcolor) left calc(100% - 4px) / 0 2px no-repeat;
+  transition:
+    color 0.35s var(--ease),
+    background-color 0.35s var(--ease),
+    background-size 0.45s var(--ease);
+  white-space: nowrap;
+}
+
+.nav > a:hover,
+.nav > a[aria-current] {
+  background-size: 100% 2px;
+}
+
+.nav .trial {
+  padding: 13px 22px;
+  border-radius: 6px;
+  background: var(--blue);
+  color: var(--ink);
+}
+
+.nav .trial:hover {
+  background: var(--sky);
+}
+
+@media (max-width: 1039px) {
+  .toggle {
+    display: block;
+  }
+
+  .nav {
+    position: absolute;
+    top: 112px;
+    right: 20px;
+    left: 20px;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    max-height: calc(100dvh - 132px);
+    padding: 18px 24px;
+    overflow-y: auto;
+    border: 2px solid var(--ink);
+    border-radius: 6px;
+    background: var(--white);
+    color: var(--ink);
+    font-family: var(--display);
+    font-size: 42px;
+    font-weight: 800;
+    line-height: 1;
+  }
+
+  .nav[data-open='true'] {
+    display: flex;
+  }
+
+  .nav > a,
+  .nav .trial {
+    padding: 11px 0;
+    background: none;
+  }
+
+  .nav > a[aria-current] {
+    text-decoration: underline 2px;
+    text-underline-offset: 8px;
+  }
+
+  .nav > a:hover {
+    color: var(--petrol);
+  }
+}
+
+@media (max-width: 359px) {
+  .header {
+    gap: 12px;
+  }
+
+  .toggle {
+    padding: 0 12px;
+  }
+}

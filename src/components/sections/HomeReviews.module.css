@@ -1,0 +1,7 @@
+.section {
+  padding-top: max(88px, calc(9 * var(--u)));
+}
+
+.list {
+  padding: max(40px, calc(4 * var(--u))) var(--gutter) 0;
+}

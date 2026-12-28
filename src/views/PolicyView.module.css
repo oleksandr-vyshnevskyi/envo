@@ -1,0 +1,47 @@
+.page {
+  padding: 156px var(--gutter) max(80px, calc(8 * var(--u)));
+}
+
+.page h1 {
+  font-family: var(--display);
+  font-size: clamp(62px, calc(9.5 * var(--u)), 250px);
+  line-height: 0.86;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+
+.page > p {
+  margin-top: 20px;
+}
+
+.sections {
+  margin-top: max(36px, calc(4 * var(--u)));
+}
+
+.sections section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px calc(5 * var(--u));
+  padding: 24px 0;
+  border-top: 2px solid var(--ink);
+}
+
+.sections h2 {
+  flex: 1 1 280px;
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.sections p {
+  flex: 2 1 400px;
+  max-width: 66ch;
+  font-size: 20px;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 450px) {
+  .sections p {
+    flex-basis: 100%;
+  }
+}

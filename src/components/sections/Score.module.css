@@ -1,0 +1,86 @@
+.section {
+  padding: max(56px, calc(6 * var(--u))) var(--gutter);
+  background: var(--sky);
+}
+
+.figure {
+  margin: 0;
+}
+
+.figure blockquote {
+  max-width: 19em;
+  margin: 22px 0 0;
+  font-size: clamp(33px, calc(4.7 * var(--u)), 88px);
+  font-weight: 700;
+  line-height: 1.06;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+.figure figcaption {
+  margin-top: 20px;
+  font-size: 20px;
+}
+
+.scale {
+  position: relative;
+  height: 128px;
+  margin-top: max(30px, calc(3.4 * var(--u)));
+}
+
+.track,
+.before,
+.after {
+  position: absolute;
+  top: 58px;
+  height: 14px;
+}
+
+.track {
+  right: 0;
+  left: 0;
+  background: var(--white);
+}
+
+.before {
+  left: 0;
+  width: 40%;
+  background: #7fb9d8;
+}
+
+.after {
+  left: 40%;
+  width: 41%;
+  background: var(--petrol);
+}
+
+.start,
+.end {
+  position: absolute;
+  top: 0;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.start {
+  right: 60%;
+}
+
+.end {
+  right: 19%;
+  font-weight: 700;
+}
+
+.scale strong {
+  display: block;
+  margin-bottom: 30px;
+  color: var(--petrol);
+  font-family: var(--display);
+  font-size: 52px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.start strong {
+  color: #2f6e90;
+}

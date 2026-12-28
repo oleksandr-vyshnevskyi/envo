@@ -1,0 +1,114 @@
+.hero {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: var(--hero);
+  padding: max(84px, calc(6.6 * var(--u))) var(--gutter) 0;
+  overflow: hidden;
+  background: var(--sky);
+}
+
+.stage {
+  display: contents;
+}
+
+.name {
+  color: var(--petrol);
+  font-family: var(--display);
+  font-size: min(calc(33 * var(--u)), calc(53vw / (var(--letters) * 0.345)));
+  line-height: 0.74;
+  letter-spacing: -0.025em;
+  white-space: nowrap;
+}
+
+.person {
+  position: absolute;
+  bottom: 0;
+  left: min(76vw, calc(50vw + 35vw * var(--ratio)));
+  height: min(calc(48 * var(--u)), calc(44 * var(--u) / var(--ratio)));
+  translate: -50% 0;
+}
+
+.person img {
+  display: block;
+  width: auto;
+  max-width: none;
+  height: 100%;
+}
+
+.text {
+  position: relative;
+  max-width: 46vw;
+  margin-top: calc(6.2 * var(--u));
+}
+
+.phrase {
+  font-size: clamp(26px, calc(3.1 * var(--u)), 58px);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+
+.focus {
+  max-width: 48ch;
+  margin-top: 10px;
+  font-size: clamp(18px, calc(1.45 * var(--u)), 25px);
+  line-height: 1.35;
+  text-wrap: pretty;
+}
+
+.link {
+  margin-top: 22px;
+}
+
+@media (min-width: 1040px) and (max-height: 720px), (min-width: 1040px) and (max-width: 1279px) {
+  .link {
+    margin-top: 16px;
+    padding: 13px 22px;
+  }
+}
+
+@media (max-width: 1039px) {
+  .hero {
+    display: block;
+    height: auto;
+    padding: 0;
+  }
+
+  .stage {
+    --width: min(92vw, 560px);
+    --body: min(112vw, 640px, calc(var(--width) / var(--ratio)));
+
+    position: relative;
+    display: block;
+    height: calc(138px + min(34vw, 230px) + var(--body) * 0.92);
+    overflow: hidden;
+  }
+
+  .name {
+    position: absolute;
+    top: 138px;
+    left: var(--gutter);
+    font-size: min(48vw, 300px, calc(86vw / (var(--letters) * 0.345)));
+  }
+
+  .person {
+    left: 56%;
+    height: var(--body);
+  }
+
+  .text {
+    max-width: none;
+    margin-top: 0;
+    padding: 28px var(--gutter) 34px;
+    background: var(--petrol);
+    color: var(--white);
+  }
+
+  .link {
+    background: var(--blue);
+    color: var(--ink);
+  }
+}

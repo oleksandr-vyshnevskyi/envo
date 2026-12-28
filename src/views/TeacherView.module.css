@@ -1,0 +1,11 @@
+.reviews {
+  padding: 0 var(--gutter) max(64px, calc(6 * var(--u)));
+}
+
+.reviews[data-after-score='true'] {
+  padding-top: max(72px, calc(7 * var(--u)));
+}
+
+.reviews h2 {
+  margin-bottom: max(28px, calc(3 * var(--u)));
+}

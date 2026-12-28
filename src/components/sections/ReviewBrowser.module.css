@@ -1,0 +1,19 @@
+.filter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px 48px;
+  padding: max(36px, calc(3.4 * var(--u))) var(--gutter);
+}
+
+.filter p {
+  font-size: 21px;
+  font-weight: 600;
+}
+
+.list {
+  padding: max(44px, calc(4.5 * var(--u))) var(--gutter) max(72px, calc(7 * var(--u)));
+  columns: 340px;
+  column-gap: calc(3 * var(--u));
+}

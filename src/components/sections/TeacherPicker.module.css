@@ -1,0 +1,150 @@
+.section {
+  padding: max(76px, calc(7.4 * var(--u))) 0 max(80px, calc(8 * var(--u)));
+}
+
+.head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 18px 48px;
+  margin-bottom: max(28px, calc(3 * var(--u)));
+  padding: 0 var(--gutter);
+}
+
+.head p {
+  max-width: 46ch;
+  margin-top: 16px;
+}
+
+.arrows {
+  display: flex;
+  gap: 8px;
+}
+
+.arrows[data-hidden='true'] {
+  display: none;
+}
+
+.arrows button {
+  display: grid;
+  place-items: center;
+  width: 60px;
+  height: 60px;
+  border: 2px solid var(--ink);
+  border-radius: 6px;
+  background: var(--white);
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.arrows button[aria-disabled='true'] {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.arrows svg {
+  fill: none;
+  stroke: currentcolor;
+  stroke-width: 2.6;
+}
+
+@media (hover: hover) {
+  .arrows button[aria-disabled='false']:hover {
+    background: var(--sky);
+  }
+}
+
+.row {
+  display: flex;
+  gap: 14px;
+  padding: 0 var(--gutter);
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-padding-left: var(--gutter);
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.row::-webkit-scrollbar {
+  display: none;
+}
+
+.card {
+  flex: 0 0 calc((100% - 42px) / 4);
+  color: var(--ink);
+  text-decoration: none;
+  scroll-snap-align: start;
+}
+
+.card:focus-visible {
+  outline-offset: -4px;
+  box-shadow: none;
+}
+
+.frame {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  background: var(--sky);
+  aspect-ratio: 4 / 4.9;
+}
+
+.frame img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.name {
+  display: block;
+  margin-top: 16px;
+  font-family: var(--display);
+  font-size: 54px;
+  font-weight: 800;
+  line-height: 0.95;
+}
+
+.card:hover .name {
+  color: var(--petrol);
+}
+
+.focus {
+  display: block;
+  margin-top: 6px;
+  color: var(--grey);
+}
+
+@media (max-width: 1039px) {
+  .card {
+    flex: 0 0 min(76%, 360px);
+  }
+}
+
+.name {
+  transition: color 0.35s var(--ease);
+}
+
+.frame img {
+  transition: transform 0.8s var(--ease);
+}
+
+.arrows svg {
+  transition: transform 0.35s var(--ease);
+}
+
+@media (hover: hover) {
+  .card:hover .frame img {
+    transform: scale(1.05);
+  }
+
+  .arrows button[aria-disabled='false']:first-child:hover svg {
+    transform: translateX(-4px);
+  }
+
+  .arrows button[aria-disabled='false']:last-child:hover svg {
+    transform: translateX(4px);
+  }
+}

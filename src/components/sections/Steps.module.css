@@ -1,0 +1,162 @@
+.section {
+  padding: max(76px, calc(7.4 * var(--u))) var(--gutter);
+}
+
+.section[data-tone='petrol'] {
+  background: var(--petrol);
+  color: var(--white);
+}
+
+.row {
+  display: flex;
+  gap: 6px;
+  height: clamp(540px, calc(44 * var(--u)), 740px);
+  margin-top: max(30px, calc(3.4 * var(--u)));
+}
+
+.step {
+  position: relative;
+  flex: 1 1 0;
+  min-width: 0;
+  height: 100%;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  background: var(--ink);
+  color: var(--white);
+  text-align: left;
+  cursor: pointer;
+  transition:
+    flex-grow 0.6s cubic-bezier(0.2, 0.8, 0.2, 1),
+    height 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.step[aria-expanded='true'] {
+  flex-grow: 2.7;
+}
+
+.step:focus-visible {
+  outline-offset: -6px;
+  box-shadow: none;
+}
+
+.photo {
+  object-fit: cover;
+}
+
+.step::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgb(6 22 32 / 55%) 0%,
+    rgb(6 22 32 / 5%) 32%,
+    rgb(6 22 32 / 35%) 50%,
+    rgb(6 22 32 / 94%) 100%
+  );
+}
+
+.number,
+.caption {
+  position: absolute;
+  z-index: 1;
+}
+
+.number {
+  top: 28px;
+  left: 26px;
+  font-family: var(--display);
+  font-size: clamp(84px, calc(8 * var(--u)), 150px);
+  font-weight: 800;
+  line-height: 0.8;
+}
+
+.caption {
+  right: 26px;
+  bottom: 28px;
+  left: 26px;
+}
+
+.name {
+  display: block;
+  font-family: var(--display);
+  font-size: clamp(32px, calc(2.7 * var(--u)), 52px);
+  font-weight: 800;
+  line-height: 0.95;
+  text-wrap: balance;
+}
+
+.step[aria-expanded='true'] .name {
+  font-size: clamp(46px, calc(4.4 * var(--u)), 84px);
+}
+
+.text {
+  display: block;
+  max-width: 46ch;
+  margin-top: 12px;
+  font-size: 19px;
+  line-height: 1.4;
+}
+
+@media (max-width: 1039px) {
+  .row {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .step,
+  .step[aria-expanded='true'] {
+    flex: 0 0 auto;
+  }
+
+  .step {
+    height: 92px;
+  }
+
+  .step[aria-expanded='true'] {
+    height: 460px;
+  }
+
+  .step[aria-expanded='false'] .photo,
+  .step[aria-expanded='false']::after {
+    display: none;
+  }
+
+  .number {
+    top: 23px;
+    left: 20px;
+    font-size: 58px;
+  }
+
+  .caption {
+    right: 20px;
+    bottom: 32px;
+    left: 74px;
+  }
+
+  .step[aria-expanded='true'] .caption {
+    bottom: 24px;
+    left: 20px;
+  }
+
+  .name {
+    font-size: 29px;
+  }
+
+  .step[aria-expanded='true'] .name {
+    font-size: 46px;
+  }
+}
+
+@media (max-width: 359px) {
+  .name {
+    font-size: 24px;
+  }
+}
+
+@media (min-width: 1040px) {
+  .row {
+    height: clamp(380px, calc(38 * var(--u)), 740px);
+  }
+}

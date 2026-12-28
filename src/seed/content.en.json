@@ -1,0 +1,443 @@
+{
+  "teachers": {
+    "asya": {
+      "name": "Asya",
+      "nameWith": "Asya",
+      "nameWhom": "Asya",
+      "focus": "Founder of ENVO, teaches from A1 to C1",
+      "summary": "Has run the school since 2021. She builds a plan around your goal, pace and personality, and her lessons are about calm and real conversation.",
+      "lead": "English isn’t about levels. It’s about speaking with confidence and using the language in real life.",
+      "bio": "My name is Asya. I founded ENVO English Academy (English – New Valuable Opportunities) and have been teaching English for over 4 years. I work with teenagers and adults, from beginner A1 to advanced C1. My own C1 level is confirmed by an international certificate. Over the years I have developed my own approach, which combines structure, modern methods, practice and individual work with every student.\n\nFor me, English is much more than grammar, vocabulary or a level. It is a tool that opens up new opportunities: studying abroad, building a career, travelling, meeting people and feeling confident anywhere English is spoken. That is why my goal is not just to pass on knowledge, but to teach students to use English freely, naturally and confidently in real life.\n\nI believe that effective learning needs an individual approach. Everyone has their own goals, pace, strengths and difficulties, so I adapt the programme, the materials and the format. I use modern resources, interactive tasks and a communicative approach, with special attention to speaking, understanding real English and overcoming the language barrier.\n\nA separate part of my work is preparing students for national and international exams: NMT, EVI, IELTS, TOEFL, FCE, CEFR, PTE and CAE. I help them understand the exam structure, master the right strategies, work on weak points and move confidently towards the result they want.\n\nI keep developing as a teacher: I study modern approaches to education, regularly practise English with native speakers and make sure that learning at ENVO meets current standards.\n\nThe atmosphere in lessons is extremely important to me. I want students not to be afraid of making mistakes, asking questions, saying what they think and trying something new. Learning should not be a source of stress, but a space where you feel supported, see your progress and gradually become more confident.\n\nWith ENVO I wanted to build more than an online school: a modern learning space that brings together quality, professionalism, an individual approach and comfortable communication. I believe that English can change lives, broaden horizons and give people the freedom to choose their own path.\n\nMy main principle: learning with me is easy and calm, mistakes are nothing to fear, and there is always room to grow.",
+      "facts": [
+        {
+          "label": "Levels",
+          "value": "A1 to C1"
+        },
+        {
+          "label": "For",
+          "value": "Teenagers and adults"
+        },
+        {
+          "label": "Exams",
+          "value": "IELTS, TOEFL, FCE, CAE, PTE, NMT, EVI"
+        },
+        {
+          "label": "Experience",
+          "value": "Over 4 years"
+        }
+      ],
+      "offline": {
+        "title": "In-person lesson in Warsaw"
+      }
+    },
+    "alina": {
+      "name": "Alina",
+      "nameWith": "Alina",
+      "nameWhom": "Alina",
+      "focus": "General and Business English, NMT",
+      "summary": "C1 level and over 3 years of teaching. She combines grammar, speaking and listening, and adapts each lesson to your interests.",
+      "lead": "I help you not just learn the rules, but feel confident in real conversation.",
+      "bio": "I have been teaching for over 3 years: General and Business English, and preparation for the NMT exam. No cramming: I want you to understand the language and know how to use it.\n\nI study linguistics at KPI and have also studied at a European university. I regularly talk with native speakers, so in lessons we work with living, modern English.\n\nI adapt every lesson to your level, goals and interests. Some people need fluent speaking, some need grammar, and some want confidence in a job interview.",
+      "facts": [
+        {
+          "label": "Level",
+          "value": "C1"
+        },
+        {
+          "label": "Focus",
+          "value": "General English, Business English, Speaking"
+        },
+        {
+          "label": "Exams",
+          "value": "NMT"
+        },
+        {
+          "label": "Experience",
+          "value": "Over 3 years"
+        }
+      ]
+    },
+    "anastazja": {
+      "name": "Anastasia",
+      "nameWith": "Anastasia",
+      "nameWhom": "Anastasia",
+      "focus": "Clear structure and IELTS at C1",
+      "summary": "Starts with your goal and a personal plan. Lots of practice, books, series and games instead of cramming, plus regular feedback.",
+      "lead": "A clear programme, fully adapted to you. You see your progress and know what to work on next.",
+      "bio": "I hold an international IELTS certificate at C1. Before we start, we define your level and goal: career, relocation, studies, an exam or speaking freely. Your personal plan is built on that.\n\nI focus on practice, not just rules. We talk about everyday life, books, films, series and games, with interactive tasks and elements of gamification.\n\nIn my free time I dance, read fantasy, novels and detective stories, watch series, and sometimes play games and draw. That makes it easy for us to find something in common.",
+      "facts": [
+        {
+          "label": "Certificate",
+          "value": "IELTS C1"
+        },
+        {
+          "label": "Focus",
+          "value": "Speaking, Grammar, Business"
+        },
+        {
+          "label": "Exams",
+          "value": "IELTS"
+        },
+        {
+          "label": "Style",
+          "value": "Clear structure and regular feedback"
+        }
+      ]
+    },
+    "olena": {
+      "name": "Olena",
+      "nameWith": "Olena",
+      "nameWhom": "Olena",
+      "focus": "Business and Financial English",
+      "summary": "12 years of experience and two degrees: in philology and in finance. She finds an approach and a programme that fit you, with living language instead of a dry textbook.",
+      "lead": "Even grammar can be interesting if you explain it simply and through real situations.",
+      "bio": "I have been teaching English for 12 years and have two degrees, in philology and in finance. I work with teenagers and adults at all levels, from A1 to C1.\n\nWhat I do best is find an approach and a programme for a particular person and their goal. My lessons aren’t about dry textbook English. They are about living language, confident conversation and practice you can use straight away in life, work or studies.\n\nFor adults I adapt the programme to their goals, pace and personality: English for work, travel, relocation, an international environment or simply for themselves.\n\nI also teach Business English and Financial English. If you want to discuss inflation, monetary policy or interest rates in English, you’ve come to the right person. This is especially valuable at advanced levels, where lessons become about real substance, not only language.\n\nChildren learn through play. For teenagers I create a modern, interactive format that keeps them interested and builds their speaking skills and confidence.",
+      "facts": [
+        {
+          "label": "Experience",
+          "value": "12 years"
+        },
+        {
+          "label": "Focus",
+          "value": "Business and Financial English"
+        },
+        {
+          "label": "For",
+          "value": "Children, teenagers and adults"
+        },
+        {
+          "label": "Education",
+          "value": "Finance and philology"
+        }
+      ]
+    },
+    "alevtyna": {
+      "name": "Alevtyna",
+      "nameWith": "Alevtyna",
+      "nameWhom": "Alevtyna",
+      "focus": "Living, modern English without stress",
+      "summary": "About 7 years of experience, a degree in philology and C1 level. In her lessons you can calmly drink tea, talk, joke and learn at your own pace.",
+      "lead": "English is above all about comfort, support and no fear of making a mistake.",
+      "bio": "I have been teaching English for about 7 years and have a lot of experience with students of different ages and levels. I have helped many of them improve their English, overcome the language barrier and use the language with more confidence in their studies and everyday life.\n\nI have a degree in philology and a confirmed C1 level, which I received in 2024.\n\nI know that many people associate learning a language with stress: it’s scary to say something wrong, forget a word or make a grammar mistake. In my lessons you don’t need to be afraid of that. We can calmly drink tea, talk, joke and learn at your pace. Mistakes are a normal and necessary part of learning, so I help you understand them and gradually lose the fear of speaking.\n\nEnglish is part of my everyday life: I watch videos, listen to podcasts and read. That’s why I want to show you not only the rules from a textbook, but also the living, modern English people really use every day. And we always work on grammar if you need it for work, studies or your own goals.",
+      "facts": [
+        {
+          "label": "Experience",
+          "value": "About 7 years"
+        },
+        {
+          "label": "Level",
+          "value": "C1"
+        },
+        {
+          "label": "Education",
+          "value": "Philology"
+        },
+        {
+          "label": "Style",
+          "value": "Conversation, modern language and a calm pace"
+        }
+      ]
+    },
+    "marina": {
+      "name": "Marina",
+      "nameWith": "Marina",
+      "nameWhom": "Marina",
+      "focus": "Speaking, pronunciation and a year in England",
+      "summary": "Over 5 years of experience and C1 confirmed by IELTS Academic. She lived and studied in England for a year. Teaches children, teenagers and adults.",
+      "lead": "My students don’t just listen, they take an active part in every lesson.",
+      "bio": "Hi! My name is Marina, and for over 5 years I have been helping students learn English and use it with more confidence in real life. My level is C1, confirmed by IELTS Academic. I have also passed an ESOL exam.\n\nI am a specialist in audiovisual arts. I lived in England for a year and studied my field on a one-year university course. Being surrounded by English every day helped me improve it and use it confidently in real conversation.\n\nI combine grammar, vocabulary, speaking and practical tasks so that English becomes a tool for real communication. I choose the programme and format to match your goals and level: travel and everyday life, work and studies, conversation or exam preparation.\n\nA comfortable atmosphere matters to me: one where you aren’t afraid to make mistakes, ask questions and try to say more. Structure, regular practice and interesting topics bring steady progress and confidence.",
+      "facts": [
+        {
+          "label": "Experience",
+          "value": "Over 5 years"
+        },
+        {
+          "label": "Certificate",
+          "value": "IELTS Academic, C1"
+        },
+        {
+          "label": "For",
+          "value": "Children, teenagers and adults"
+        },
+        {
+          "label": "Abroad",
+          "value": "A year of living and studying in England"
+        }
+      ]
+    }
+  },
+  "reviews": [
+    {
+      "text": "In a month I see more progress than in half a year with another tutor. I finally speak freely!",
+      "author": "Student",
+      "course": "General English",
+      "language": "en"
+    },
+    {
+      "text": "My level has gone up so much that I now chat and write texts with ease. THANK YOU!",
+      "author": "Student",
+      "course": "Speaking and writing",
+      "language": "en"
+    },
+    {
+      "text": "Thank you so much! So many topics came back to me. Everything is much easier now.",
+      "author": "Student",
+      "course": "Grammar",
+      "language": "en"
+    },
+    {
+      "text": "Thank you very much! Alina really enjoys your lessons.",
+      "author": "Student’s mum",
+      "course": "English for kids",
+      "language": "en"
+    },
+    {
+      "text": "The lesson was really interesting and had a pleasant atmosphere. There was a lot of speaking practice. I definitely want to continue!",
+      "author": "Student",
+      "course": "Trial lesson",
+      "language": "en"
+    },
+    {
+      "text": "My daughter says the lessons are interesting and full of substance. She looks forward to every one and gets great results.",
+      "author": "Student’s mum",
+      "course": "",
+      "language": "en"
+    },
+    {
+      "text": "Every lesson brings new knowledge. I can already express my thoughts freely in English. You are the best teacher!",
+      "author": "Student",
+      "course": "General English",
+      "language": "en"
+    },
+    {
+      "text": "I really like your approach, you are very attentive. The lessons are effective and the topics are relevant.",
+      "author": "Student",
+      "course": "",
+      "language": "en"
+    },
+    {
+      "text": "Great atmosphere, lots of practice. We talk all the time and learn to express our thoughts. No cramming, just practice.",
+      "author": "Student",
+      "course": "Speaking practice",
+      "language": "en"
+    },
+    {
+      "text": "The lessons are never boring, there’s a new topic every time. Grammar comes in small portions. Interesting and educational!",
+      "author": "Student",
+      "course": "",
+      "language": "en"
+    },
+    {
+      "text": "You explain the material very clearly and create a pleasant atmosphere. Thanks to you I feel progress and more confidence.",
+      "author": "Student",
+      "course": "",
+      "language": "en"
+    },
+    {
+      "text": "Yes, I really liked the first lesson, Anastasia is a wonderful teacher!",
+      "author": "Student",
+      "course": "Trial lesson",
+      "language": "en"
+    },
+    {
+      "text": "My daughter loves going to the lessons, she really likes learning through play. Anastasia is a very good teacher, thank you.",
+      "author": "Student’s mum",
+      "course": "",
+      "language": "en"
+    },
+    {
+      "text": "She is my favourite teacher now! She explains grammar so well that it has become a piece of cake. Thank you so much!",
+      "author": "Student",
+      "course": "",
+      "language": "en"
+    },
+    {
+      "text": "Dima got over his fear of speaking thanks to you. We will definitely be back!",
+      "author": "Dima’s mum",
+      "course": "",
+      "language": "en"
+    },
+    {
+      "text": "Thanks to you I improved my English. I can speak and understand! I will miss you. Keep in touch!",
+      "author": "Yuliia",
+      "course": "General English",
+      "language": "en"
+    },
+    {
+      "text": "Thank you, I’ve fallen in love with English! I’ll finally get a decent grade this year. You’re great!",
+      "author": "Student",
+      "course": "",
+      "language": "en"
+    },
+    {
+      "text": "You are the best teacher for me! Thanks for teaching such a lazy boy.",
+      "author": "Maks",
+      "course": "General English",
+      "language": "en"
+    },
+    {
+      "text": "I really enjoyed it! I can feel the level and the experience. The teacher’s energy is great. I was 95% switched on right away. I haven’t had practice like this for a long time.",
+      "author": "Student",
+      "course": "",
+      "language": "en"
+    },
+    {
+      "text": "I’ve just done a mock NMT and got 166! Questions 17–22 went really well, and I hardly made any mistakes even in grammar. I’m very happy, thank you so much!",
+      "author": "Student",
+      "course": "NMT preparation",
+      "language": "en"
+    },
+    {
+      "text": "I will recommend you to everyone with all my heart. Your lessons are the best, everything is so clear.",
+      "author": "Student",
+      "course": "",
+      "language": "en"
+    },
+    {
+      "text": "Thank you so much for the grammar course! I revised everything I wanted, and it was all very clear. I want to keep learning.",
+      "author": "Student",
+      "course": "Grammar",
+      "language": "en"
+    },
+    {
+      "text": "Thank you to my teacher for the support. I really enjoy studying with her and want to add one more day of lessons.",
+      "author": "Student",
+      "course": "",
+      "language": "en"
+    },
+    {
+      "text": "Everything is just wow. Such a convenient platform, and all the lessons are so interesting!",
+      "author": "Student",
+      "course": "",
+      "language": "en"
+    },
+    {
+      "text": "A wonderful young specialist who explains everything clearly. Studying with her is simple and easy, and the lesson flies by.",
+      "author": "Khrystyna",
+      "course": "",
+      "language": "en"
+    },
+    {
+      "text": "I’ve been lucky with a teacher for the second time. Alevtyna is very attentive, takes all my requests into account and gives great homework.",
+      "author": "Zhenia",
+      "course": "",
+      "language": "en"
+    },
+    {
+      "text": "Alia is simply amazing, I adore her! We haven’t had many lessons, but after the very first one I wanted to come back.",
+      "author": "Student",
+      "course": "",
+      "language": "en"
+    },
+    {
+      "text": "Special thanks for the teacher! Alevtyna is wonderful, pleasant and sincere. You can feel that she really cares about her students.",
+      "author": "Student",
+      "course": "",
+      "language": "en"
+    },
+    {
+      "text": "Wonderful! I really liked Alia, she’s great, a true professional.",
+      "author": "Yana",
+      "course": "",
+      "language": "en"
+    },
+    {
+      "text": "I enjoyed working on my pronunciation, and I started to understand other people better. There’s a lot of practice, so I use what I already know more actively.",
+      "author": "Student",
+      "course": "Pronunciation",
+      "language": "en"
+    },
+    {
+      "text": "I try to take lessons regularly, and in 8 months I’ve made real progress. My grammar has improved and everything has fallen into place. A pleasant, comfortable atmosphere.",
+      "author": "Student",
+      "course": "",
+      "language": "en"
+    },
+    {
+      "text": "Thank you for the lesson, Daniel loved it!",
+      "author": "Daniel’s mum",
+      "course": "",
+      "language": "en"
+    }
+  ],
+  "prices": [
+    {
+      "name": "One-to-one",
+      "description": "Just you and the teacher, with a programme built around your goal and pace."
+    },
+    {
+      "name": "In a pair",
+      "description": "You learn together with someone. Students choose this format most often."
+    },
+    {
+      "name": "In a group",
+      "description": "4–5 people: more voices, more conversation and a low price per hour."
+    },
+    {
+      "name": "Speaking club",
+      "description": "Pure conversation on a set topic. A good addition to lessons."
+    },
+    {
+      "name": "Specialised English",
+      "description": "Business, biology, medicine, maths or the vocabulary of your field."
+    },
+    {
+      "name": "International exams",
+      "description": "IELTS, TOEFL, FCE, CAE and others. Strategy, the exam format and a plan built around your date."
+    },
+    {
+      "name": "NMT and EVI preparation",
+      "description": "Work with the exam format and regular progress checks."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is the first lesson really free?",
+      "answer": "Yes. You meet the teacher and we check your level for free. After the lesson you decide whether you want to continue."
+    },
+    {
+      "question": "Is the trial lesson really free?",
+      "answer": "Yes. You meet the teacher, we check your level, and then you decide whether you want to continue."
+    },
+    {
+      "question": "I don’t know my level. Is that a problem?",
+      "answer": "No. We will check your level for free in the trial lesson."
+    },
+    {
+      "question": "Can I choose the teacher myself?",
+      "answer": "Yes, tell us when we get in touch. If you’re not sure, we will match someone to your goal, level and schedule."
+    },
+    {
+      "question": "How long does a package of 8 lessons last?",
+      "answer": "About a month with two lessons a week. Your first package costs less, and you’ll find the price above, in the lesson packages."
+    },
+    {
+      "question": "Where do lessons take place?",
+      "answer": "Online, on Zoom or Google Meet. All you need is internet, a camera and a microphone."
+    },
+    {
+      "question": "How can I pay?",
+      "answer": ""
+    },
+    {
+      "question": "What if I need to cancel a lesson?",
+      "answer": ""
+    },
+    {
+      "question": "How long is the trial lesson?",
+      "answer": ""
+    },
+    {
+      "question": "Can I start from zero?",
+      "answer": "Yes. We teach from the first words to C1, and in the trial lesson you speak as much as you can."
+    },
+    {
+      "question": "Do you teach children too?",
+      "answer": "Yes. Olena and Marina teach children and teenagers. Younger ones learn through play."
+    },
+    {
+      "question": "How much do further lessons cost?",
+      "answer": "It depends on the format. You will find current prices and packages on the “Courses and prices” page."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+.section {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 18px 48px;
+  margin-top: max(80px, calc(8 * var(--u)));
+  padding: max(56px, calc(6 * var(--u))) var(--gutter);
+  background: var(--petrol);
+  color: var(--white);
+}
+
+.title {
+  max-width: 7.4em;
+}

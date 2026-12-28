@@ -1,0 +1,209 @@
+.section {
+  padding: max(80px, calc(8 * var(--u))) var(--gutter);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+  gap: 48px calc(2 * var(--u));
+  margin: max(30px, calc(3 * var(--u))) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.grid h3 {
+  margin: 20px 0 6px;
+  font-size: 26px;
+  line-height: 1.2;
+}
+
+.grid li > p {
+  max-width: 40ch;
+}
+
+.scene {
+  position: relative;
+  height: clamp(230px, calc(19 * var(--u)), 340px);
+  overflow: hidden;
+}
+
+.scene[data-tone='sky'] {
+  background: var(--sky);
+}
+
+.scene[data-tone='petrol'] {
+  background: var(--petrol);
+}
+
+.scene[data-tone='ink'] {
+  background: var(--ink);
+}
+
+.scene[data-tone='blue'] {
+  background: var(--blue);
+}
+
+.growth {
+  position: absolute;
+  inset: 24px 28px 16px;
+  display: flex;
+  gap: 10px;
+}
+
+.growth > div {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.growth > div > div {
+  background: #7fb9d8;
+}
+
+.growth > div:last-child > div {
+  background: var(--petrol);
+}
+
+.growth span {
+  font-size: 18px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.message {
+  position: absolute;
+  top: 26px;
+  left: 24px;
+  padding: 13px 18px;
+  border-radius: 6px;
+  background: var(--white);
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.voice {
+  position: absolute;
+  right: 24px;
+  bottom: 28px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  height: 78px;
+  padding: 0 20px;
+  border-radius: 6px;
+  background: var(--sky);
+}
+
+.voice span {
+  width: 6px;
+  background: var(--petrol);
+}
+
+.call {
+  position: absolute;
+  inset: 22px 24px;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 8px;
+}
+
+.call > div {
+  position: relative;
+  overflow: hidden;
+  border-radius: 6px;
+}
+
+.call img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.call span {
+  position: absolute;
+  bottom: 9px;
+  left: 10px;
+  padding: 2px 9px;
+  border-radius: 4px;
+  background: rgb(6 22 32 / 78%);
+  color: var(--white);
+  font-size: 15px;
+}
+
+.call > div:last-child {
+  display: grid;
+  place-items: center;
+  background: var(--blue);
+  font-family: var(--display);
+  font-size: 72px;
+  font-weight: 800;
+}
+
+.bars {
+  position: absolute;
+  inset: 0 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+}
+
+.bars p {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.bars > div > div {
+  height: 8px;
+  margin-top: 7px;
+  background: var(--white);
+}
+
+.bars > div > div > div {
+  height: 100%;
+  background: var(--petrol);
+}
+
+.phrase {
+  position: absolute;
+  top: 50%;
+  right: 20px;
+  left: 26px;
+  transform: translateY(-50%);
+}
+
+.phrase p:first-child {
+  margin-bottom: 12px;
+  font-size: 22px;
+  font-weight: 600;
+  text-decoration: line-through 2px;
+}
+
+.phrase p:last-child {
+  font-family: var(--display);
+  font-size: clamp(54px, calc(5 * var(--u)), 92px);
+  font-weight: 800;
+  line-height: 0.88;
+}
+
+.wave {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.wave path {
+  fill: none;
+  stroke: var(--sky);
+  stroke-width: 7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}

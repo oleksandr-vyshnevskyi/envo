@@ -1,0 +1,47 @@
+.section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 36px calc(6 * var(--u));
+  padding: max(80px, calc(8 * var(--u))) var(--gutter);
+}
+
+.frame {
+  flex: 1 1 320px;
+  max-width: 520px;
+}
+
+.frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.text {
+  flex: 1.6 1 380px;
+}
+
+.text h2 {
+  margin-bottom: 30px;
+  font-size: clamp(30px, calc(3.9 * var(--u)), 70px);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.text p {
+  max-width: 60ch;
+  margin-bottom: 18px;
+  font-size: 21px;
+}
+
+.text a {
+  margin-top: 8px;
+}
+
+@media (max-width: 767px) {
+  .frame,
+  .text {
+    flex-basis: 100%;
+  }
+}

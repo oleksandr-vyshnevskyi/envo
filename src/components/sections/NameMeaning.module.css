@@ -1,0 +1,44 @@
+.section {
+  padding: max(64px, calc(6 * var(--u))) var(--gutter);
+  background: var(--petrol);
+  color: var(--white);
+}
+
+.section h2 {
+  margin-bottom: 26px;
+  font-size: 25px;
+}
+
+.section p {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px calc(3 * var(--u));
+  padding: 14px 0;
+  border-top: 2px solid rgb(255 255 255 / 32%);
+}
+
+.word {
+  flex: 2 1 300px;
+  font-family: var(--display);
+  font-size: clamp(70px, calc(12 * var(--u)), 230px);
+  font-weight: 800;
+  line-height: 0.86;
+  letter-spacing: -0.015em;
+}
+
+.word span {
+  color: var(--sky);
+}
+
+.text {
+  flex: 1 1 260px;
+  font-size: 21px;
+  line-height: 1.35;
+}
+
+@media (max-width: 380px) {
+  .word {
+    font-size: 58px;
+  }
+}
