@@ -81,16 +81,51 @@
   .photo {
     object-position: var(--position-narrow);
   }
+
+  .title,
+  .hero[data-size='home'] .title {
+    font-size: min(21.6vw, max(88px, 14.2vw));
+  }
 }
 
 @media (max-width: 359px) {
   .title,
   .hero[data-size='home'] .title {
-    font-size: 68px;
+    font-size: 20.6vw;
+  }
+}
+
+@media (max-width: 1039px) and (min-height: 501px) {
+  .media {
+    bottom: 30%;
+  }
+
+  .media::after {
+    content: '';
+    position: absolute;
+    inset: 40% 0 -1px;
+    background: linear-gradient(
+      180deg,
+      rgb(11 34 48 / 0%) 0%,
+      rgb(11 34 48 / 78%) 52%,
+      var(--ink) 100%
+    );
+  }
+
+  .hero::before,
+  .hero[data-size='home']::before {
+    bottom: auto;
+    height: 180px;
+    background: linear-gradient(180deg, rgb(6 22 32 / 62%) 0%, rgb(6 22 32 / 0%) 100%);
   }
 }
 
 @media (max-width: 1039px) and (max-height: 500px) {
+  .hero::before,
+  .hero[data-size='home']::before {
+    background: linear-gradient(90deg, rgb(6 22 32 / 86%) 0%, rgb(6 22 32 / 34%) 100%);
+  }
+
   .hero {
     min-height: max(340px, 100svh);
   }

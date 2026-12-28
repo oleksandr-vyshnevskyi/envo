@@ -1,7 +1,7 @@
 'use client'
 
 import Link from 'next/link'
-import { useRef, useState } from 'react'
+import { useRef, useState, type MouseEvent } from 'react'
 
 import { useCopy } from '@/components/CopyProvider'
 import { Photo } from '@/components/ui/Photo'
@@ -28,17 +28,13 @@ export const Cast = ({ teachers }: { teachers: TeacherView[] }) => {
     if (index !== current && teachers[index]) setCurrent(index)
   }
 
-  const pick = (index: number) => {
-    setCurrent(index)
+  const selectFirst = (event: MouseEvent, index: number) => {
     const row = rowRef.current
-    if (!row) return
-    const max = row.scrollWidth - row.clientWidth
-    if (max < 20) return
-    const isCalm = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-    row.scrollTo({
-      left: (max * index) / (teachers.length - 1),
-      behavior: isCalm ? 'auto' : 'smooth',
-    })
+    const isSwiper = row && row.scrollWidth - row.clientWidth >= 20
+    const isKeyboard = event.detail === 0
+    if (isSwiper || isKeyboard || index === current) return
+    event.preventDefault()
+    setCurrent(index)
   }
 
   return (
@@ -57,13 +53,12 @@ export const Cast = ({ teachers }: { teachers: TeacherView[] }) => {
         onScroll={syncWithScroll}
       >
         {teachers.map((item, index) => (
-          <button
+          <Link
             key={item.slug}
-            type="button"
-            aria-pressed={index === current}
-            aria-label={item.name}
+            href={routes.teacher(item.slug)}
             className={styles.card}
-            onClick={() => pick(index)}
+            data-active={index === current}
+            onClick={(event) => selectFirst(event, index)}
           >
             {item.photo && (
               <Photo
@@ -81,10 +76,10 @@ export const Cast = ({ teachers }: { teachers: TeacherView[] }) => {
               )}
               <span className={styles.name}>{item.name}</span>
             </span>
-          </button>
+          </Link>
         ))}
       </div>
-      <div aria-live="polite" className={styles.details}>
+      <div className={styles.details}>
         <div className={styles.about}>
           <h3>{teacher.focus}</h3>
           <p className="muted">{teacher.summary}</p>

@@ -10,17 +10,15 @@
   position: relative;
   flex: 1 1 0;
   min-width: 0;
-  padding: 0;
   overflow: hidden;
-  border: 0;
   background: var(--grey);
   color: var(--white);
-  text-align: left;
-  cursor: pointer;
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
   transition: flex-grow 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
-.card[aria-pressed='true'] {
+.card[data-active='true'] {
   flex-grow: 2.4;
 }
 
@@ -66,7 +64,7 @@
   line-height: 1.2;
 }
 
-.card[aria-pressed='true'] .quote {
+.card[data-active='true'] .quote {
   display: block;
 }
 
@@ -78,7 +76,7 @@
   line-height: 0.9;
 }
 
-.card[aria-pressed='true'] .name {
+.card[data-active='true'] .name {
   font-size: clamp(64px, calc(7.4 * var(--u)), 142px);
 }
 
@@ -140,7 +138,7 @@
   }
 
   .card,
-  .card[aria-pressed='true'] {
+  .card[data-active='true'] {
     flex: 0 0 min(84%, 440px);
     border-radius: 6px;
     scroll-snap-align: center;
@@ -151,7 +149,7 @@
   }
 
   .name,
-  .card[aria-pressed='true'] .name {
+  .card[data-active='true'] .name {
     font-size: clamp(64px, calc(7.4 * var(--u)), 142px);
   }
 }
@@ -167,7 +165,11 @@
 }
 
 @media (hover: hover) {
-  .card[aria-pressed='false']:hover .photo {
+  .card[data-active='false']:hover .photo {
     transform: scale(1.05);
   }
+}
+
+.card:hover {
+  color: var(--white);
 }

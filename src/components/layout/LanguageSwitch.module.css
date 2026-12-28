@@ -86,9 +86,8 @@
 
 @media (max-width: 1039px) {
   .box {
-    margin-top: 10px;
-    padding-top: 12px;
-    border-top: 2px solid var(--sky);
+    align-self: stretch;
+    margin-top: 16px;
   }
 
   .button {
@@ -99,26 +98,48 @@
     position: static;
     display: flex;
     flex-wrap: wrap;
+    justify-content: space-between;
     gap: 4px;
-    margin: 0 -6px;
     padding: 0;
     border: 0;
+    background: none;
+    color: var(--white);
     font-family: var(--text);
     font-size: 16px;
     font-weight: 600;
-    visibility: visible;
+    line-height: 1.5;
+    visibility: inherit;
     opacity: 1;
     transform: none;
   }
 
   .list a {
-    gap: 6px;
-    padding: 0 6px;
+    gap: 8px;
+    padding: 0 8px;
+    color: var(--white);
+  }
+
+  .list a:hover,
+  .list a[aria-current] {
+    background: rgb(183 224 246 / 18%);
   }
 }
 
-@media (max-width: 379px) {
+@media (min-width: 600px) and (max-width: 1039px) {
   .list {
-    flex-direction: column;
+    justify-content: flex-start;
+    gap: 12px;
+  }
+}
+
+@media (max-width: 359px) {
+  .list {
+    gap: 0;
+    font-size: 14px;
+  }
+
+  .list a {
+    gap: 6px;
+    padding: 0 5px;
   }
 }

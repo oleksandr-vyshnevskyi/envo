@@ -36,7 +36,7 @@ export const PhotoHero = ({
         alt={alt}
         fill
         preload
-        sizes="100vw"
+        sizes="(max-width: 600px) 110vw, 100vw"
         className={styles.photo}
         style={{ '--position': position, '--position-narrow': positionNarrow } as CSSProperties}
       />

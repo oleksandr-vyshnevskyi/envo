@@ -47,7 +47,7 @@ export const HomeView = async ({ locale }: { locale: Locale }) => {
         image="/images/hero.jpg"
         alt={home.photo}
         position="50% 30%"
-        positionNarrow="62% 50%"
+        positionNarrow="79% 50%"
       />
       <Levels />
       <Mistakes locale={locale} />
