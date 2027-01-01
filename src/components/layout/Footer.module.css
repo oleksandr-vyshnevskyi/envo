@@ -104,6 +104,20 @@
   color: var(--muted);
 }
 
+@media (max-width: 1039px) {
+  .bottom {
+    gap: 0 20px;
+  }
+
+  .bottom p {
+    flex-basis: 100%;
+  }
+
+  .bottom a {
+    padding: 10px 0;
+  }
+}
+
 .bottom a:hover {
   color: var(--white);
 }

@@ -5,6 +5,7 @@ import { getCopy, type Locale } from '@/content'
 import { getSettings, getTeachers } from '@/lib/data'
 import { getRoutes } from '@/lib/routes'
 
+import { CurrentYear } from './CurrentYear'
 import styles from './Footer.module.css'
 
 export const Footer = async ({ locale }: { locale: Locale }) => {
@@ -71,7 +72,7 @@ export const Footer = async ({ locale }: { locale: Locale }) => {
       </div>
       <div className={styles.bottom}>
         <p>
-          © {new Date().getFullYear()} {site.name}
+          © <CurrentYear built={new Date().getFullYear()} /> {site.name}
         </p>
         <Link href={routes.policy}>{nav.policy}</Link>
         <a href="https://vyshnevsky.com/" target="_blank" rel="noopener" lang="en">
